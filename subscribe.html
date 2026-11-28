@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Subscribe - Living Skillfully</title>
+    <title>Living Skillfully Newsletter</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -92,6 +92,12 @@
             text-align: left;
         }
 
+        /* Keep the page's newsletter introduction, not the embed's duplicate copy.
+           Scope this to the pre-submit state so confirmations remain visible. */
+        .form-wrapper .ml-embedded .row-form .ml-form-embedContent {
+            display: none;
+        }
+
         .back-link {
             display: inline-block;
             margin-top: 2rem;
@@ -123,9 +129,9 @@
         <div class="card">
             <span class="brand-name">Living Skillfully</span>
 
-            <h1 class="page-title">Stay Connected</h1>
+            <h1 class="page-title">Join the Living Skillfully newsletter</h1>
             <p class="page-subtitle">
-                Join the community for reflections on living with more intention, clarity, and skill.
+                Reflections on stress, work, and how we take care of ourselves, plus simple body-based practices to try.
             </p>
 
             <hr class="divider">
