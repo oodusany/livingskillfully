@@ -22,11 +22,13 @@
 
       gtag('config', 'G-KXD333XBMQ');
     </script>
+    <link rel="stylesheet" href="refresh.css">
 </head>
-<body>
+<body class="refresh">
     <div class="cursor-dot" data-cursor-dot></div>
     <div class="cursor-outline" data-cursor-outline></div>
 
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="header">
         <nav class="nav">
             <div class="nav-brand">
@@ -40,24 +42,23 @@
             </div>
 
             <div class="nav-menu" id="nav-menu">
-                <a href="#about-me" class="nav-link" data-text="About Me">Me</a>
-                <a href="#life-coaching" class="nav-link" data-text="Work Together">Us</a>
-                <a href="#coaching-style" class="nav-link" data-text="My Approach">How</a>
-                <a href="#blog" class="nav-link" data-text="Musings">Musings</a>
-                <a href="buy-me-a-coffee.html" class="nav-link" data-text="Buy me a Coffee">Buy me a Coffee</a>
-                <a href="#book-session" class="nav-link cta-link" data-text="Work With Me">Work With Me</a>
-            </div>
+        <a href="#community" class="nav-link">Community</a>
+        <a href="#life-coaching" class="nav-link">1:1 Coaching</a>
+        <a href="#practices" class="nav-link">Practices</a>
+        <a href="#blog" class="nav-link">Musings</a>
+        <a href="https://www.skool.com/living-skillfully-4542/about" class="nav-link cta-link">Join the Community</a>
+    </div>
 
-            <div class="nav-toggle" id="nav-toggle">
+            <button type="button" class="nav-toggle" id="nav-toggle" aria-controls="nav-menu" aria-expanded="false" aria-label="Open navigation">
                 <span class="toggle-line"></span>
                 <span class="toggle-line"></span>
                 <span class="toggle-line"></span>
-            </div>
+            </button>
         </nav>
     </header>
 
-    <main>
-        <section id="home" class="hero">
+    <main id="main-content">
+<section id="home" class="hero">
             <div class="container">
                 <div class="hero-content">
                     <div class="hero-text">
@@ -65,33 +66,42 @@
                             <span class="live-skillfully">Live <em>skillfully</em>.</span><br>
                             <span class="thrive-wholly">Thrive <em>wholly</em>.</span>
                         </h1>
-                        <p class="hero-modality">Somatic Life &amp; Leadership Coaching</p>
-                        <p class="hero-tagline">For people ready to reconnect with themselves, move through what's keeping them stuck, and create lives that feel aligned, sustainable, and alive.</p>
+                        <p class="hero-modality">Somatic Practice &amp; Coaching</p>
+                        <p class="hero-tagline">For women in tech who want their appetite for life back.</p>
+                        <p class="hero-offerings">Somatic coaching · Mindful movement · Guided meditations</p>
 
                         <div class="hero-primary-cta">
-                            <div class="hero-cta-section">
-                                <a href="#book-session" class="btn btn-primary btn-cta-bounce">
-                                    Work Together
-                                </a>
-                            </div>
-                        </div>
+        <div class="hero-cta-section refresh-hero-actions">
+            <a class="btn btn-primary" href="https://www.skool.com/living-skillfully-4542/about">Join the Community</a>
+            <a class="btn refresh-secondary" href="#life-coaching">1:1 Coaching</a>
+        </div>
+    </div>
                     </div>
 
                     <div class="hero-visual">
                         <div class="hero-image">
-                            <img src="hero-image1.png" alt="Kemi Odusanya, Somatic Life & Leadership Coach" class="hero-photo">
+                            <img src="hero-image1.png" width="620" height="620" fetchpriority="high" alt="Kemi Odusanya, Somatic Life & Leadership Coach" class="hero-photo">
                         </div>
                     </div>
-                </div>
-
                 </div>
             </div>
         </section>
 
-        <section id="life-coaching" class="life-coaching">
+<section id="community" class="refresh-community">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-eyebrow">Practice Together</span>
+                <h2 class="section-title">Living Skillfully Community</h2>
+                <p class="refresh-intro">Come as you are. Practice gentle movement and meditation at your own pace, with reflection prompts to notice what stress has pushed aside and what you want to make room for again.</p>
+                <a class="btn btn-primary" href="https://www.skool.com/living-skillfully-4542/about">Join the Community</a>
+            </div>
+        </div>
+    </section>
+
+<section id="life-coaching" class="life-coaching">
             <div class="container">
                 <div class="section-header centered">
-                    <span class="section-eyebrow">Work Together</span>
+                    <span class="section-eyebrow">Work Together · 1:1 Coaching</span>
                     <h2 class="section-title">Somatic Life &amp; Leadership Coaching</h2>
                     <p class="section-subtitle">This is coaching for the whole person. We don't only think through what's happening in your life — we also pay attention to how it lives in you, so change can take root and last.</p>
                 </div>
@@ -115,53 +125,23 @@
                     </ul>
 
                     <p class="work-note">Whatever you bring, we meet it with curiosity — making space for thought, emotion, the body, and the whole of your experience.</p>
-                </div>
+                <div class="refresh-inquiry"><a class="btn refresh-secondary" href="#book-session">Start a Conversation</a><p>A short inquiry, not a booking.</p></div></div>
             </div>
         </section>
 
-        <section id="coaching-style" class="coaching-style">
-            <div class="container">
-                <div class="style-content">
-                    <div class="style-text">
-                        <div class="approach-header">
-                            <div class="approach-titles">
-                                <span class="section-eyebrow">My Approach</span>
-                                <h2 class="section-title">Coaching that includes the body</h2>
-                                <span class="approach-icon">🌿</span>
-                            </div>
-                        </div>
+<section id="practices" class="refresh-practices">
+        <div class="container">
+            <span class="section-eyebrow">Practices</span>
+            <h2 class="section-title">Start with what you need today.</h2>
+            <ul class="refresh-practice-list">
+                <li><div><h3>Quiet the noise</h3><p>A guided meditation from Living Skillfully.</p></div><a href="https://youtu.be/qXCVaaV957U">Try the 15-minute reset</a></li>
+                <li><div><h3>Move with a little more ease</h3><p>A gentle morning practice from Moving Skillfully.</p></div><a href="https://youtu.be/fYKWxU467yY">Try a morning reset</a></li>
+            </ul>
+            <a class="refresh-more-practices" href="/practice/">Explore the Practice Picker</a>
+        </div>
+    </section>
 
-                        <div class="approach-content">
-                            <p class="approach-intro">Traditional coaching tends to focus on thoughts, goals, insight, and behavior. My work includes all of that — and also pays attention to what's happening in your body and nervous system as we talk.</p>
-
-                            <p class="approach-description">In a session, we might work with your thoughts and beliefs and your emotions, alongside sensation, breath, movement, impulses, and the patterns of tension or ease that surface while you describe a situation.</p>
-
-                            <p class="approach-description">This isn't about the body holding some magical answer. It's that insight alone doesn't always create change. The body can offer another source of information about patterns that are hard to reach through thinking alone.</p>
-
-                            <p class="approach-description">My approach draws from three traditions:</p>
-
-                            <p class="approach-description pillar-text-right">🤝 <strong>Co-Active Coaching</strong> — deep listening, powerful questions, values, perspective, choice, and partnership.</p>
-
-                            <p class="approach-description pillar-text-right">🌱 <strong>Somatic work</strong> — my training in Somatic Experiencing® informs how I work with the body, sensation, the nervous system, and embodied patterns.</p>
-
-                            <p class="approach-description pillar-text-right">🧠 <strong>Mindfulness + the science of change</strong> — building awareness and practicing new responses so insight can become lived change.</p>
-
-                            <p class="approach-outcome">The result is change that feels grounded and real — not just understood, but lived.</p>
-
-                        </div>
-                    </div>
-
-                    <div class="style-visual">
-                        <div class="style-image-container">
-                            <img src="hero-image3.jpeg" alt="Holistic coaching approach" class="style-photo">
-                            <div class="style-accent-shape"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="about-me" class="about-me">
+<section id="about-me" class="about-me">
             <div class="container">
                 <div class="section-header">
                     <span class="section-eyebrow">About Me</span>
@@ -171,7 +151,7 @@
                 <div class="about-content">
                     <div class="about-text">
                         <div class="text-block">
-                            <p class="lead-text">On the outside, I had a successful career. But inside, I carried stress in my body and restlessness in my heart. My journey into mindfulness and coaching began as a way to ease that discomfort — and it became a deeper path of reconnection. Now, I help others do the same: listening inward, tending to what's been ignored, and creating lives that feel aligned, sustainable, and alive.</p>
+                            <p class="lead-text">On the outside, I had a successful career. But inside, I carried stress in my body and restlessness in my heart. My journey into mindfulness and coaching began as a way to ease that discomfort — and it became a deeper path of reconnection. Now, I help others do the same: listening inward, tending to what's been ignored, and creating lives that feel aligned, sustainable, and alive.</p><p class="refresh-story-note">I think of burnout like dust on a light bulb. The light is still there. Part of my work is helping you clear away what’s built up so you can see it again.</p>
                         </div>
 
                         <div class="about-expand">
@@ -207,8 +187,51 @@
 
                     <div class="about-visual">
                         <div class="about-image-container">
-                            <img src="hero-image2.jpeg" alt="Your guide - life coach" class="about-photo">
+                            <img loading="lazy" width="480" height="640" src="hero-image2.jpeg" alt="Your guide - life coach" class="about-photo">
                             <div class="visual-accent"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<section id="coaching-style" class="coaching-style">
+            <div class="container">
+                <div class="style-content">
+                    <div class="style-text">
+                        <div class="approach-header">
+                            <div class="approach-titles">
+                                <span class="section-eyebrow">My Approach</span>
+                                <h2 class="section-title">Coaching that includes the body</h2>
+                                <span class="approach-icon">🌿</span>
+                            </div>
+                        </div>
+
+                        <div class="approach-content">
+                            <p class="approach-intro">Traditional coaching tends to focus on thoughts, goals, insight, and behavior. My work includes all of that — and also pays attention to what's happening in your body and nervous system as we talk.</p>
+
+                            <p class="approach-description">In a session, we might work with your thoughts and beliefs and your emotions, alongside sensation, breath, movement, impulses, and the patterns of tension or ease that surface while you describe a situation.</p>
+
+                            <p class="approach-description">This isn't about the body holding some magical answer. It's that insight alone doesn't always create change. The body can offer another source of information about patterns that are hard to reach through thinking alone.</p>
+
+                            <p class="approach-description">Four strands shape my approach:</p>
+
+                            <p class="approach-description pillar-text-right">🤝 <strong>Co-Active Coaching</strong> — deep listening, powerful questions, values, perspective, choice, and partnership.</p>
+
+                            <p class="approach-description pillar-text-right">🌱 <strong>Somatic Work</strong> — my ongoing Somatic Experiencing® training informs how we notice and work with patterns of stress as they show up in the body.</p>
+                            <p class="approach-description pillar-text-right">✷ <strong>Somatic Movement</strong> — slow, guided movement to notice where you’re holding tension and explore moving with more ease.</p>
+
+                            <p class="approach-description pillar-text-right">🧠 <strong>Mindfulness + the Science of Change</strong> — building awareness and practicing new responses so insight can become lived change.</p>
+
+                            <p class="approach-outcome">The result is change that feels grounded and real — not just understood, but lived.</p>
+
+                        </div>
+                    </div>
+
+                    <div class="style-visual">
+                        <div class="style-image-container">
+                            <img loading="lazy" width="480" height="640" src="hero-image3.jpeg" alt="Holistic coaching approach" class="style-photo">
+                            <div class="style-accent-shape"></div>
                         </div>
                     </div>
                 </div>
@@ -232,7 +255,7 @@
                     </li>
                     <li>
                         <strong>Somatic Experiencing® Professional Training</strong>
-                        — Somatic Experiencing International
+                        — Somatic Experiencing International · In progress
                     </li>
                 </ul>
 
@@ -249,7 +272,7 @@
     </div>
 </section>
 
-        <section id="testimonials" class="testimonials">
+<section id="testimonials" class="testimonials">
             <div class="container">
                 <div class="section-header centered">
                     <span class="section-eyebrow">Client Voices</span>
@@ -259,7 +282,7 @@
 
                 <div class="testimonial-carousel">
                     <div class="carousel-container">
-                        <div class="carousel-track">
+                        <div class="carousel-track" aria-live="polite">
 
 
                             <div class="testimonial-card">
@@ -400,11 +423,7 @@ Grateful for the experience and looking forward to staying in touch."
                     </button>
 
                     <!-- Pagination Dots -->
-                    <div class="carousel-dots">
-                        <button class="dot active" data-slide="0"></button>
-                        <button class="dot" data-slide="1"></button>
-                        <button class="dot" data-slide="2"></button>
-                    </div>
+                    <div class="carousel-dots" role="group" aria-label="Choose a testimonial"><button type="button" class="dot active" data-slide="0" aria-label="Show testimonial 1 of 7" aria-pressed="true"></button><button type="button" class="dot" data-slide="1" aria-label="Show testimonial 2 of 7" aria-pressed="false"></button><button type="button" class="dot" data-slide="2" aria-label="Show testimonial 3 of 7" aria-pressed="false"></button><button type="button" class="dot" data-slide="3" aria-label="Show testimonial 4 of 7" aria-pressed="false"></button><button type="button" class="dot" data-slide="4" aria-label="Show testimonial 5 of 7" aria-pressed="false"></button><button type="button" class="dot" data-slide="5" aria-label="Show testimonial 6 of 7" aria-pressed="false"></button><button type="button" class="dot" data-slide="6" aria-label="Show testimonial 7 of 7" aria-pressed="false"></button></div>
                 </div>
 
                 <div class="testimonials-footer">
@@ -413,7 +432,7 @@ Grateful for the experience and looking forward to staying in touch."
             </div>
         </section>
 
-        <section id="book-session" class="book-session">
+<section id="book-session" class="book-session">
             <div class="container">
                 <div class="booking-content">
                     <div class="booking-text">
@@ -423,7 +442,7 @@ Grateful for the experience and looking forward to staying in touch."
                     </div>
 
                     <div class="booking-form-section">
-                        <button class="booking-form-toggle" id="booking-form-toggle">
+                        <button class="booking-form-toggle" id="booking-form-toggle" type="button" aria-expanded="false" aria-controls="booking-form-container">
                             <span class="toggle-icon">✷</span>
                             <span class="toggle-text">Start a Conversation</span>
                             <span class="toggle-arrow">→</span>
@@ -433,14 +452,14 @@ Grateful for the experience and looking forward to staying in touch."
                             <form class="booking-form" action="https://formspree.io/f/mgvylore" method="POST" id="booking-form-test">
                             <h3>Start a Conversation</h3>
                             <div class="form-group">
-                                <input type="text" name="name" placeholder="Your Name" required>
+                                <input type="text" name="name" aria-label="Your name" placeholder="Your Name" required>
                             </div>
                             <div class="form-group">
-                                <input type="email" name="email" placeholder="Email Address" required>
+                                <input type="email" name="email" aria-label="Email address" placeholder="Email Address" required>
                             </div>
                             <div class="form-group">
                                 <label class="form-label">What brings you here?</label>
-                                <textarea name="drawing_to_coaching" placeholder="Share what's bringing you to this point..." rows="3" required></textarea>
+                                <textarea name="drawing_to_coaching" aria-label="What brings you here?" placeholder="Share what's bringing you to this point..." rows="3" required></textarea>
                             </div>
                             <button type="submit" class="btn btn-primary full-width">Send</button>
                             <p class="form-reassurance">You'll hear back from me within 48 hours.</p>
@@ -451,85 +470,7 @@ Grateful for the experience and looking forward to staying in touch."
             </div>
         </section>
 
-        <section id="blog" class="blog">
-            <div class="container">
-                <div class="section-header centered">
-                    <span class="section-eyebrow">Insights</span>
-                    <h2 class="section-title">Reflections & Musings</h2>
-                    <p class="section-subtitle">Thoughtful explorations on living skillfully, authentic growth, and the art of inner work.</p>
-                </div>
-
-                <div class="blog-grid">
-                    <article class="blog-card featured">
-                        <div class="blog-image">
-                            <img src="Article image/On Knowing/first image.png" alt="The journey of knowing and unknowing" class="blog-photo">
-                            <div class="blog-category">Transformation</div>
-                        </div>
-                        <div class="blog-content">
-                            <time class="blog-date">February 22, 2026</time>
-                            <h3 class="blog-title">
-                                <a href="on-knowing-unknowing-and-becoming.html" class="blog-link">
-                                    On Knowing, Unknowing, and Becoming
-                                </a>
-                            </h3>
-                            <p class="blog-excerpt">
-                                To commit to knowing oneself or another is, paradoxically, a commitment to undoing what we think we already know. A deep exploration of how we freeze ourselves and others in fixed identities, and the transformative power of meeting each moment—and each person—with fresh eyes.
-                            </p>
-                            <div class="blog-meta">
-                                <span class="read-time">10min read</span>
-                                <a href="on-knowing-unknowing-and-becoming.html" class="blog-link">Read Article →</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="blog-card">
-                        <div class="blog-image">
-                            <img src="Article image/A2-1-blog-image.jpg" alt="Contemplating self-awareness and ego" class="blog-photo">
-                            <div class="blog-category">Self-Awareness</div>
-                        </div>
-                        <div class="blog-content">
-                            <time class="blog-date">October 2025</time>
-                            <h3 class="blog-title">
-                                <a href="oh-my-ego.html" class="blog-link">
-                                    Oh My Ego
-                                </a>
-                            </h3>
-                            <p class="blog-excerpt">
-                                "Millennials... Have we outdone ourselves in this self-awareness thing?" A meditation on awareness, equanimity, and what happens when the ego becomes the one trying to transcend the ego. Exploring how to hold our patterns with tenderness instead of obsession.
-                            </p>
-                            <div class="blog-meta">
-                                <span class="read-time">8min read</span>
-                                <a href="oh-my-ego.html" class="blog-link">Read Article →</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="blog-card">
-                        <div class="blog-image">
-                            <img src="blog-image-1.jpg" alt="Person overwhelmed by pushing through" class="blog-photo">
-                            <div class="blog-category">Mindfulness</div>
-                        </div>
-                        <div class="blog-content">
-                            <time class="blog-date">July 2025</time>
-                            <h3 class="blog-title">
-                                <a href="the-hidden-cost-of-pushing-through.html" class="blog-link">
-                                    The Hidden Cost of Pushing Through
-                                </a>
-                            </h3>
-                            <p class="blog-excerpt">
-                                We're taught that persistence is a virtue, that pushing through discomfort leads to growth. But what happens when "pushing through" becomes our default response to everything? Exploring the hidden costs of this pattern and the wisdom that emerges when we learn to pause instead.
-                            </p>
-                            <div class="blog-meta">
-                                <span class="read-time">7min read</span>
-                                <a href="the-hidden-cost-of-pushing-through.html" class="blog-link">Read Article →</a>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section class="contact" id="contact">
+<section class="contact" id="contact">
             <div class="container">
                 <div class="contact-content">
                     <div class="contact-text">
@@ -548,7 +489,8 @@ Grateful for the experience and looking forward to staying in touch."
                             </div>
                             <div class="contact-item">
                                 <span class="contact-label">YouTube</span>
-                                <a href="https://youtube.com/@livingskillfullywithkemi" class="contact-link" target="_blank">Guided Meditations & Coaching Tools</a>
+                                <div><a href="https://youtube.com/@livingskillfullywithkemi" class="contact-link" target="_blank" rel="noopener">Living Skillfully · Guided meditations</a></div>
+                                <div><a href="https://www.youtube.com/@movingskillfully" class="contact-link" target="_blank" rel="noopener">Moving Skillfully · Mindful movement</a></div>
                             </div>
                         </div>
                     </div>
@@ -557,10 +499,10 @@ Grateful for the experience and looking forward to staying in touch."
                         <p class="form-comfort-cue">Not sure what to write? Just introduce yourself — that's enough to start.</p>
                         <form class="contact-form" action="https://formspree.io/f/xpwrrqny" method="POST">
                             <div class="form-group">
-                                <input type="text" name="name" placeholder="Your Name" required>
+                                <input type="text" name="name" aria-label="Your name" placeholder="Your Name" required>
                             </div>
                             <div class="form-group">
-                                <input type="email" name="email" placeholder="Email Address" required>
+                                <input type="email" name="email" aria-label="Email address" placeholder="Email Address" required>
                             </div>
                             <div class="form-group">
                                 <label class="form-label">How can I support you?</label>
@@ -598,6 +540,89 @@ Grateful for the experience and looking forward to staying in touch."
                 </div>
             </div>
         </section>
+
+<section id="blog" class="blog">
+            <div class="container">
+                <div class="section-header centered">
+                    <span class="section-eyebrow">Insights</span>
+                    <h2 class="section-title">Reflections & Musings</h2>
+                    <p class="section-subtitle">Thoughtful explorations on living skillfully, authentic growth, and the art of inner work.</p>
+                </div>
+
+                <div class="blog-grid">
+                    <article class="blog-card featured">
+                        <div class="blog-image">
+                            <img src="Article image/On Knowing/first image.png" alt="The journey of knowing and unknowing" class="blog-photo">
+                            <div class="blog-category">Transformation</div>
+                        </div>
+                        <div class="blog-content">
+                            <time class="blog-date">February 22, 2026</time>
+                            <h3 class="blog-title">
+                                <a href="/on-knowing-unknowing-and-becoming.html" class="blog-link">
+                                    On Knowing, Unknowing, and Becoming
+                                </a>
+                            </h3>
+                            <p class="blog-excerpt">
+                                To commit to knowing oneself or another is, paradoxically, a commitment to undoing what we think we already know. A deep exploration of how we freeze ourselves and others in fixed identities, and the transformative power of meeting each moment—and each person—with fresh eyes.
+                            </p>
+                            <div class="blog-meta">
+                                <span class="read-time">10min read</span>
+                                <a href="/on-knowing-unknowing-and-becoming.html" class="blog-link">Read Article →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <img src="Article image/A2-1-blog-image.jpg" alt="Contemplating self-awareness and ego" class="blog-photo">
+                            <div class="blog-category">Self-Awareness</div>
+                        </div>
+                        <div class="blog-content">
+                            <time class="blog-date">October 2025</time>
+                            <h3 class="blog-title">
+                                <a href="/oh-my-ego.html" class="blog-link">
+                                    Oh My Ego
+                                </a>
+                            </h3>
+                            <p class="blog-excerpt">
+                                "Millennials... Have we outdone ourselves in this self-awareness thing?" A meditation on awareness, equanimity, and what happens when the ego becomes the one trying to transcend the ego. Exploring how to hold our patterns with tenderness instead of obsession.
+                            </p>
+                            <div class="blog-meta">
+                                <span class="read-time">8min read</span>
+                                <a href="/oh-my-ego.html" class="blog-link">Read Article →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <img src="blog-image-1.jpg" alt="Person overwhelmed by pushing through" class="blog-photo">
+                            <div class="blog-category">Mindfulness</div>
+                        </div>
+                        <div class="blog-content">
+                            <time class="blog-date">July 2025</time>
+                            <h3 class="blog-title">
+                                <a href="/the-hidden-cost-of-pushing-through.html" class="blog-link">
+                                    The Hidden Cost of Pushing Through
+                                </a>
+                            </h3>
+                            <p class="blog-excerpt">
+                                We're taught that persistence is a virtue, that pushing through discomfort leads to growth. But what happens when "pushing through" becomes our default response to everything? Exploring the hidden costs of this pattern and the wisdom that emerges when we learn to pause instead.
+                            </p>
+                            <div class="blog-meta">
+                                <span class="read-time">7min read</span>
+                                <a href="/the-hidden-cost-of-pushing-through.html" class="blog-link">Read Article →</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <aside class="refresh-newsletter" aria-labelledby="newsletter-heading">
+                    <h3 id="newsletter-heading">A letter from Living Skillfully</h3>
+                    <p>Personal reflections and simple practices for coming back to yourself.</p>
+                    <a class="btn refresh-secondary" href="/subscribe.html">Join the newsletter</a>
+                </aside>
+            </div>
+        </section>
     </main>
 
     <footer class="footer">
@@ -609,12 +634,13 @@ Grateful for the experience and looking forward to staying in touch."
                 </div>
                 <p class="footer-tagline">Guiding you toward authentic, intentional living</p>
             </div>
+            <div class="refresh-footer-links"><a href="#about-me">About</a><a href="#contact">Contact</a><a href="/tango.html">Dance</a><a href="/subscribe.html">Join the newsletter</a><a href="/buy-me-a-coffee.html">Buy me a coffee</a></div>
             <div class="footer-bottom">
-                <p>&copy; 2025 Living Skillfully. All rights reserved.</p>
+                <p>&copy; Living Skillfully</p>
             </div>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="home-refresh.js" defer></script>
 </body>
 </html>
